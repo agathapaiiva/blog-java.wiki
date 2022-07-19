@@ -2,7 +2,7 @@
 
 # **Bem vindo ao Blog-Java wiki!**
 
-`**1-Introdução:**` | [[pagina-introducao|internal-ref]] 
+`**1-Introdução:**` 
 
 * A história do Java;
 * Evoluções do Java;
