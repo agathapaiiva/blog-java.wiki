@@ -1,10 +1,7 @@
 ![java-icon](https://user-images.githubusercontent.com/40298927/174925141-07490c3f-d64f-4db3-b6b5-e32329127264.png) 
 
-# **Introdução | A história do Java | Evoluções do Java**
-
 <p> 
 A linguagem Java pode ser definida como uma linguagem de Programação Orientada a Objetos que é amplamente utilizada para o desenvolvimento de software, jogos, computação em nuvem, big data, inteligência artificial e internet das coisas. 
-
 
 Bom a historia do Java foi iniciada pelo James Gosling, inicialmente chamou a linguagem de OAK devido a uma homenagem a uma árvore de carvalho o qual observava pela janela da organização. Entretanto o mesmo descobriu que não poderia utilizar esse nome, pois já existia uma linguagem com essa nomenclatura. Com o passar do tempo em 1991 a equipe da Sun Microsystems, ao visitar uma cafeteria local no Vale do Silicio, resolveu adotar o nome JAVA. "Java é uma ilha da Indonésia onde o primeiro café foi produzido"
 
