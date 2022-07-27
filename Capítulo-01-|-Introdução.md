@@ -18,6 +18,9 @@ Importante ressaltar que a linguagem JAVA pertence hoje a empresa Oracle, desde 
 
 ![Captura de tela de 2022-07-21 22-51-00](https://user-images.githubusercontent.com/40298927/180344965-5e37fd59-2de7-435f-addf-630ede584680.png) 
 
+![Captura de tela de 2022-07-27 14-50-10](https://user-images.githubusercontent.com/40298927/181336869-af322f58-7388-4414-95fb-542e9b4d0397.png)
+
+
 [**definição .java** : Trata-se de um arquivo que é chamado de classe nele contem elementos do código Java que utilizamos para representar objetos do mundo real. Dentro dela é comum declararmos atributos e métodos, que representam, respectivamente, as características e comportamentos desse objeto.]
 
 [**definição .class** :] Trata-se de um arquivo .JAVA compilado criado pelo compilador Java. Nele contém bytecode, que é um código de programa binário que é executável quando executado por uma Java Virtual Machine (JVM). Os arquivos class são geralmente agrupados em arquivos .JAR
