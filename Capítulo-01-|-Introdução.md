@@ -16,7 +16,9 @@ Importante ressaltar que a linguagem JAVA pertence hoje a empresa Oracle, desde 
 * `Tipada:` A linguagem Java é fortemente tipada, isso vem graças a utilização da Tipagem Estática utilizada pelo Java. Lembrando: linguagem tipada, ou linguagem tipificada, é aquela que usa variáveis com tipos específicos.
 * `Compilada:` O código de um programa escrito em Java é compilado para uma forma intermediária de código denominada bytecode, que é interpretada pela JVM (Java Virtual Machine),conforme o exemplo mostrado na figura abaixo:
 
-![Captura de tela de 2022-07-21 22-51-00](https://user-images.githubusercontent.com/40298927/180344965-5e37fd59-2de7-435f-addf-630ede584680.png) 
+![Diagrama sem nome drawio](https://user-images.githubusercontent.com/40298927/181348767-c0301992-31f2-4a36-a5ec-a62a542813d1.png)
+
+**Exemplo prático:** 
 
 ![Captura de tela de 2022-07-27 14-50-10](https://user-images.githubusercontent.com/40298927/181336869-af322f58-7388-4414-95fb-542e9b4d0397.png)
 
