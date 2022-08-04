@@ -3,7 +3,7 @@
 <p> 
 A linguagem Java pode ser definida como uma linguagem de Programação Orientada a Objetos que é amplamente utilizada para o desenvolvimento de software, jogos, computação em nuvem, big data, inteligência artificial e internet das coisas. 
 
-Bom a historia do Java foi iniciada pelo James Gosling, inicialmente chamou a linguagem de OAK devido a uma homenagem a uma árvore de carvalho o qual observava pela janela da organização. Entretanto o mesmo descobriu que não poderia utilizar esse nome, pois já existia uma linguagem com essa nomenclatura. Com o passar do tempo em 1991 a equipe da Sun Microsystems, ao visitar uma cafeteria local no Vale do Silicio, resolveu adotar o nome JAVA. "Java é uma ilha da Indonésia onde o primeiro café foi produzido"
+Bom a história do Java foi iniciada pelo James Gosling, inicialmente chamou a linguagem de OAK devido a uma homenagem a uma árvore de carvalho o qual observava pela janela da organização. Entretanto o mesmo descobriu que não poderia utilizar esse nome, pois já existia uma linguagem com essa nomenclatura. Com o passar do tempo em 1991 a equipe da Sun Microsystems, ao visitar uma cafeteria local no Vale do Silicio, resolveu adotar o nome JAVA. "Java é uma ilha da Indonésia onde o primeiro café foi produzido"
 
 Em 1992 foi criado o mascote do Java, chamado Duke. Em 1995 foi ano que realmente a linguagem JAVA foi oficialmente lançada. No ano seguinte em 1996 ocorreu o lançamento do JDK Java Development Kit. 
 
@@ -28,8 +28,6 @@ Importante ressaltar que a linguagem JAVA pertence hoje a empresa Oracle, desde 
 [**definição .class** :] Trata-se de um arquivo .JAVA compilado criado pelo compilador Java. Nele contém bytecode, que é um código de programa binário que é executável quando executado por uma Java Virtual Machine (JVM). Os arquivos class são geralmente agrupados em arquivos .JAR
 
 [**definição de JAR** :] Um arquivo Java Archive, mais conhecido como JAR usado pelo Java Runtime Environment (JRE), uma estrutura usada para executar programas Java. Os arquivos JAR podem servir como bibliotecas de programas ou como programas independentes que são executados se o JRE estiver instalado no computador ou dispositivo móvel.
-
-* `Imperativa`: É a pessoa desenvolvedora que diz como é o quê exatamente um programa deverá realizar. É nesse paradigma que surgiram os laços de repetição (For, While, Do While), estruturas condicionais (If, Switch-Case) e atribuições de valor à variáveis para controle de estados.
 
 * `JDK (Java Development Kit)` : JDK é a sigla para Java Development Kit. O kit de desenvolvimento Java é um conjunto de utilitários que permite criar sistemas de software para a plataforma Java.
 
