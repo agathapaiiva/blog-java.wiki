@@ -1,16 +1,29 @@
 ![java-icon](https://user-images.githubusercontent.com/40298927/174925141-07490c3f-d64f-4db3-b6b5-e32329127264.png) 
 
-<p> Vamos começar esse capítulo abordando um tema fundamental variável. </p>
+<p> Na base de qualquer linguagem de programação estão seus tipos de dados e operadores, e JAVA não é uma exceção. Esses elementos definem os limites de uma linguagem e determina o tipo de tarefas às quais ela pode ser aplicada dentro de um sistema/aplicação. Os tipos de dados são especialmente importantes em JAVA porque a mesma é considerada uma linguagem fortemente tipada.</p>
 
 <p> A variável pode ser definida como um recurso das linguagens de programação utilizado para armazenar valores em memória. Dessa forma sempre que precisarmos obter esse valor, basta referenciarmos. </p> 
 
-<p> A seguir, temos um exemplo de declaração das variáveis do tipo primitivo. </p>
+**`Tipos Primitivos`**
 
-![Captura de tela de 2022-08-24 23-45-04](https://user-images.githubusercontent.com/40298927/186562658-5dfedcde-908f-4e64-8a74-2c9e78154344.png)
+![Capturar_select-area_20221207220550](https://user-images.githubusercontent.com/40298927/206331060-292042e1-6b49-4528-80c3-3e33869e6c10.png)
 
-Alguns pontos de atenção na imagem anterior: 
-* Na linha 7, estamos declarando uma variável informando o tipo, o nome e seu valor;
-* Na linha 10, instrução para imprimir um texto e valor da variável;  
+Vale ressaltar que o termo **primitivo** é usado para indicar que esses tipos não são de objetos no sentindo de Orientação Objeto e sim valores binários comuns.
 
+**`Tipos Inteiro`**
+
+No Java é definido quatro tipos inteiros: conforme apresentado na imagem a seguir: 
+
+![Capturar_select-area_20221207225106](https://user-images.githubusercontent.com/40298927/206336611-1331e2da-2967-41e2-a9c6-226af7e7f37a.png)
+
+O tipo inteiro mais usado é **int**. Variáveis de tipo int costumam ser empregadas no controle de laços, na indexação de arrays e na execução de cálculos inteiros para fins gerais.  
+
+**`Tipos de ponto flutuante`**
+
+Os tipos de ponto flutuante podem representar números que têm componentes fracionários. Há dois tipos de ponto flutuante, **float** e **double**, que representam números de precisão simples e dupla, respectivamente. 
+
+ ![Capturar_select-area_20221207225119](https://user-images.githubusercontent.com/40298927/206336630-a7841181-ae77-43ac-972b-3e82df2fa998.png)
+
+De ambos, o double é mais usado, porque todas as funções matemáticas da biblioteca de classe Java usam valores double. 
 
 :[👈] <a href="https://github.com/agathapaiiva/blog-java"> voltar para página anterior </a>
