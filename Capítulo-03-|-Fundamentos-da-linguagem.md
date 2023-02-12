@@ -35,9 +35,14 @@ Após entendermos sobre os tipo primitivos e como os operadores ariméticos são
 O escopo de variável pode ser definido como um ambiente onde uma determinada variável pode ser acessada. No Java, o escopo de variáveis vai de acordo com o bloco onde a mesma foi declara. 
 
 Vale ressaltar que quando falamos de bloco estamos falando uma espaço delimitado com inicio e fim, conforme apresentado na imagem a seguir:
+
 ![Capturar_select-area_20230211214823](https://user-images.githubusercontent.com/40298927/218287415-86709b44-08f0-4eee-bfd8-ff06fc5475de.png)
 
-Dito isso, a variável é criada
+Dito isso, imagine uma variavel criada dentro de um bloco, a mesma se torna inacessível interpretador sair do bloco de execução, ao qual ela pertence. Com isso esta variável não pode ser lida ou manipulada por rotinas e códigos que estão fora do seu bloco de declaração, ou seja, fora do escopo da variável.
+
+Em uma Classe, podemos visualizar a diferença de escopos. Os atributos (variáveis) são declarados no corpo principal da Classe, sendo portanto, acessíveis por todos os métodos.
+
+Caso você declare uma variável **dentro do método**, o escopo dessa variável está limitado apenas ao corpo desse método, ou seja, dentro das chaves que limitam o método.
 
 
 
