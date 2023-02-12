@@ -30,5 +30,15 @@ Podemos conferir alguns exemplos de operações matemáticas utilizando os tipos
 
 ![Capturar_select-area_20230206231842](https://user-images.githubusercontent.com/40298927/217131167-a788b64b-6322-416f-9953-ecd6b530d359.png)
 
+Após entendermos sobre os tipo primitivos e como os operadores ariméticos são aplicado no Java, a leitura a seguir irá abordar sobre **escopo de variável**.
+
+O escopo de variável pode ser definido como um ambiente onde uma determinada variável pode ser acessada. No Java, o escopo de variáveis vai de acordo com o bloco onde a mesma foi declara. 
+
+Vale ressaltar que quando falamos de bloco estamos falando uma espaço delimitado com inicio e fim, conforme apresentado na imagem a seguir:
+![Capturar_select-area_20230211214823](https://user-images.githubusercontent.com/40298927/218287415-86709b44-08f0-4eee-bfd8-ff06fc5475de.png)
+
+Dito isso, a variável é criada
+
+
 
 :[👈] <a href="https://github.com/agathapaiiva/blog-java"> voltar para página anterior </a>
