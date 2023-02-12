@@ -44,6 +44,8 @@ Em uma Classe, podemos visualizar a diferença de escopos. Os atributos (variáv
 
 Caso você declare uma variável **dentro do método**, o escopo dessa variável está limitado apenas ao corpo desse método, ou seja, dentro das chaves que limitam o método.
 
+![Capturar_select-area_20230211223803](https://user-images.githubusercontent.com/40298927/218288437-307fb3a3-4742-45a7-bfe6-c1f2da0c33e6.png)
+
 
 
 :[👈] <a href="https://github.com/agathapaiiva/blog-java"> voltar para página anterior </a>
