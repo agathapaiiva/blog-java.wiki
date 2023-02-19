@@ -48,6 +48,22 @@ Caso você declare uma variável **dentro do método**, o escopo dessa variável
 
 **`Entrada de dados`**
 
-Considerando-se que você precisa que o usuário responda um questionário que irá apresentar na tela. Nos deparamos com a seguinte pergunta: Como ler o valor que o usuário digitou? A resposta está na utilização da **Classe Scanner do Java.**    
+Considerando-se que você precisa que o usuário responda um questionário que irá apresentar na tela. Nos deparamos com a seguinte pergunta: Como ler o valor que o usuário digitou em seu teclado? A resposta está na utilização da **Classe Scanner do Java.**    
+
+Na linguagem Java, a partir do Java 1.5 ou Java 5.0, o pacote de classes **java.util** disponibilizou a classe Scanner, que implementa operações de entrada de dados pelo teclado.
+
+A classe Scanner possui vários métodos que possibilitam a entrada de dados de diferentes tipos, entre eles destacam-se:
+
+**`String next()`** - retorna uma cadeia de caracteres simples, ou seja, que não usa o caractere espaço em branco;
+**`double nextDouble()`** - retorna um número em notação de ponto flutuante normalizada em precisão dupla de 64 bits (usado para receber valores reais ou monetários);
+**`boolean hasNextDouble()`** - retorna true se o próximo dado de entrada pode ser interpretado como um valor double;
+**`int nextInt()`** - retorna um número inteiro de 32 bits;
+**`boolean hasNextInt()`** - retorna true se o próximo dado de entrada pode ser interpretado como um valor int;
+**`String nextLine()`** - retorna uma cadeia de caracteres, por exemplo: “BlogJava”;
+**`long nextLong()`** - retorna um número inteiro de 64 bits.
+
+Para utilizar a classe Scanner em uma aplicação Java deve-se proceder da seguinte maneira:
+
+
 
 :[👈] <a href="https://github.com/agathapaiiva/blog-java"> voltar para página anterior </a>
