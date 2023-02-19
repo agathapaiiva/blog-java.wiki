@@ -46,6 +46,7 @@ Caso você declare uma variável **dentro do método**, o escopo dessa variável
 
 ![Capturar_select-area_20230211223803](https://user-images.githubusercontent.com/40298927/218288437-307fb3a3-4742-45a7-bfe6-c1f2da0c33e6.png)
 
-
+**`Entrada de dados`**
+Considerando-se que você precisa que o usuário responda um questionário que irá apresentar na tela. Nos deparamos com a seguinte pergunta: Como ler o valor que o usuário digitou? A resposta está na utilização da **Classe Scanner do Java.**    
 
 :[👈] <a href="https://github.com/agathapaiiva/blog-java"> voltar para página anterior </a>
