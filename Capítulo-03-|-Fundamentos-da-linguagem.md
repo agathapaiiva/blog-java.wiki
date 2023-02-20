@@ -71,6 +71,7 @@ diferentes tipos, entre eles destacam-se:
 
 A seguir podemos vê na prática como podemos utilizar do recurso da Classe Scanner: 
 
+![Capturar_select-area_20230219204710](https://user-images.githubusercontent.com/40298927/219985252-f0ec524c-1923-441d-801c-5d56e5c6cac9.png)
 
 
 :[👈] <a href="https://github.com/agathapaiiva/blog-java"> voltar para página anterior </a>
