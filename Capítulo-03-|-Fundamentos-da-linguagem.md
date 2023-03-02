@@ -73,5 +73,12 @@ A seguir podemos vê na prática como podemos utilizar do recurso da Classe Scan
 
 ![Capturar_select-area_20230219204710](https://user-images.githubusercontent.com/40298927/219985252-f0ec524c-1923-441d-801c-5d56e5c6cac9.png)
 
+**`Palavras Reservadas`**
+
+![Capturar_select-area_20230302193819](https://user-images.githubusercontent.com/40298927/222576222-ec5e972f-0676-48d4-8493-1d0980caf487.png)
+
+![Capturar_select-area_20230302193909](https://user-images.githubusercontent.com/40298927/222576237-f8bb3f37-9a67-4d81-9edc-3772fe28f9c9.png)
+
+-->_fonte: Book Começando a programar em Java para leigos._
 
 :[👈] <a href="https://github.com/agathapaiiva/blog-java"> voltar para página anterior </a>
