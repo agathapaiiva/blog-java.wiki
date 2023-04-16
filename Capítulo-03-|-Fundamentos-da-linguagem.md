@@ -26,7 +26,7 @@ Os tipos de ponto flutuante podem representar números que têm componentes frac
 
 De ambos, o double é mais usado, porque todas as funções matemáticas da biblioteca de classe Java usam valores double. 
 
-Podemos conferir alguns exemplos de operações matemáticas utilizando os tipos de variáveis do Java. 
+Podemos conferir alguns exemplos de **`operações matemáticas/operadores aritméticos`** utilizando os tipos de variáveis do Java. 
 
 ![Capturar_select-area_20230206231842](https://user-images.githubusercontent.com/40298927/217131167-a788b64b-6322-416f-9953-ecd6b530d359.png)
 
@@ -78,6 +78,7 @@ A seguir podemos vê na prática como podemos utilizar do recurso da Classe Scan
 ![Capturar_select-area_20230302193819](https://user-images.githubusercontent.com/40298927/222576222-ec5e972f-0676-48d4-8493-1d0980caf487.png)
 
 ![Capturar_select-area_20230302193909](https://user-images.githubusercontent.com/40298927/222576237-f8bb3f37-9a67-4d81-9edc-3772fe28f9c9.png)
+
 
 _Fontes: - Book Começando a Programar em Java para Leigos; Book Java para Iniciantes; Vídeos aulas Isiflix_
 
