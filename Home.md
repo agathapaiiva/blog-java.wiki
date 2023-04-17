@@ -26,7 +26,7 @@
 * Entrada de dados;
 
 `**4-Iremos aprender sobre:**`
-* Operadores lógicos; 
+* Operadores; 
 * IF/Else;
 * Switch-Case;
 * While;
