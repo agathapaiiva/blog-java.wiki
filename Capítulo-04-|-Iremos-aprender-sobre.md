@@ -79,11 +79,30 @@ As operações lógicas trabalham sobre valores booleanos verdadeiro ou falso, t
 | FALSO             |  VERDADEIRO      | FALSO      | 
 | FALSO             |  FALSO           | VERDADEIRO |
 
-Agora que você entendeu a tabela verdade, podemos citar os operadores lógicos utilizamos na linguagem JAVA, lembrando que cada linguagem tem a sua variação de representatividade dos operadores citados: 
+Agora que você entendeu a tabela verdade, podemos citar os **operadores lógicos** utilizamos na linguagem JAVA, lembrando que cada linguagem tem a sua variação de representatividade dos operadores citados: 
 
-* && = AND
-* || = OU
-* ! = NOT 
+| OPERADOR  | NOME                           | DESCRIÇÃO |
+| :-------- | :------------------------------| :--------- |
+| &         |  E lógico                      | Retorna true se ambos os operandos forem verdadeiros. |
+|           |  OU lógico                     | Retorna true se pelo menos um dos operandos for verdadeiro. |
+| ^         |  XOR (OU exclusivo)            | Retorna true se apenas um dos operandos for verdadeiro. | 
+| &&        |  E lógico em curto-circuito    | Retorna true se ambos os operandos forem verdadeiros. |
+|           |  OU lógico em curto circuito   | Retorna true se pelo menos um dos operandos for verdadeiro.|
+| !         | NÃO lógico                     | Retorna false caso o operando seja avaliado como verdadeiro, ou true se for falso. |
+
+
+***
+
+Agora iremos aprender sobre os **Operadores Relacionais** ou de comparação como também é conhecido: 
+
+| OPERADOR  | NOME             | DESCRIÇÃO |
+| :-------- | :----------------| :--------- |
+| ==        |  IGUAL Á         | Retorna true se os operandos forem iguais |
+| !=        |  DIFERENTE       | Retorna true se os operandos são diferentes |
+| >         |  MAIOR           | Retorna true se o operando à esquerda for maior que o da direita | 
+| <         |  MENOR           | Retorna true se o operando à esquerda for menor que o da direita |
+| <=        |  MENOR OU IGUAL  | Retorna true se o operando à esquerda for menor ou igual ao da direita |
+| >=        |  MAIOR OU IGUAL  | Retorna true se o operando à esquerda for maior ou igual ao da direita |
 
 _Fontes: Vídeos aulas Isiflix_ e https://dicasdeprogramacao.com.br/
 
