@@ -85,6 +85,6 @@ Agora que você entendeu a tabela verdade, podemos citar os operadores lógicos 
 * || = OU
 * ! = NOT 
 
-_Fontes: Vídeos aulas Isiflix_ e Site Dicas de Programação
+_Fontes: Vídeos aulas Isiflix_ e https://dicasdeprogramacao.com.br/
 
 :[👈] <a href="https://github.com/agathapaiiva/blog-java"> voltar para página anterior </a>
