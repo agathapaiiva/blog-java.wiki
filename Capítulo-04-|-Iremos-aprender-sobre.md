@@ -90,7 +90,7 @@ Agora que você entendeu a tabela verdade, podemos citar os **operadores lógico
 | ❌         |  OU lógico em curto circuito   | Retorna true se pelo menos um dos operandos for verdadeiro.|
 | !         |  NÃO lógico                    | Retorna false caso o operando seja avaliado como verdadeiro, ou true se for falso. |
 
-**Uma observação da tabela de operadores lógicos: **
+**Uma observação da tabela de operadores lógicos:**
 * Símbolo do operadore OU lógico é |  
 * Símbolo do operador OU lógico em curto circuito é || 
 
