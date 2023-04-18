@@ -25,7 +25,8 @@
 * Operadores aritméticos;
 * Entrada de dados;
 
-`**4-Iremos aprender sobre:**`
+<a href="https://github.com/agathapaiiva/blog-java/wiki/Cap%C3%ADtulo-04-%7C-Iremos-aprender-sobre"> `**4-Iremos aprender sobre:**` </a>
+
 * Operadores; 
 * IF/Else;
 * Switch-Case;
