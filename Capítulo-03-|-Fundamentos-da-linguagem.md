@@ -82,4 +82,4 @@ A seguir podemos vê na prática como podemos utilizar do recurso da Classe Scan
 
 _Fontes: - Book Começando a Programar em Java para Leigos; Book Java para Iniciantes; Vídeos aulas Isiflix_
 
-:[👈] <a href="https://github.com/agathapaiiva/blog-java"> voltar para página anterior </a>
+:[👈] <a href="https://github.com/agathapaiiva/blog-java/wiki"> voltar para página anterior </a>
