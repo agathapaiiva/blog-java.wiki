@@ -109,4 +109,4 @@ Agora iremos aprender sobre os **Operadores Relacionais** ou de comparação com
 
 _Fontes: Vídeos aulas Isiflix_ e https://dicasdeprogramacao.com.br/
 
-:[👈] <a href="https://github.com/agathapaiiva/blog-java"> voltar para página anterior </a>
+:[👈] <a href="https://github.com/agathapaiiva/blog-java/wiki"> voltar para página anterior </a>
